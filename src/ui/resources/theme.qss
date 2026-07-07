@@ -1,0 +1,44 @@
+QMainWindow {
+    background-color: #f5f7fb;
+}
+
+QWidget {
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+
+QGroupBox {
+    background: white;
+    border: 1px solid #d9d9d9;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+QGroupBox::title {
+    left: 12px;
+    padding: 0 4px;
+}
+
+QPushButton {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    min-height: 36px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #1d4ed8;
+}
+
+QPushButton:pressed {
+    background-color: #1e40af;
+}
+
+QLabel {
+    color: #222;
+}
